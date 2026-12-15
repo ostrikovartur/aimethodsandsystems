@@ -1,0 +1,11 @@
+# Python та Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Системні файли та IDE
+.vscode/
+.DS_Store
+Thumbs.db
